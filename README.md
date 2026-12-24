@@ -59,7 +59,7 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,12,24&height=90&section=footer"/>
 </p>
-### 🐍 Contribution Snake
+<!-- ### 🐍 Contribution Snake -->
 
 <!-- <div align="center">
   <picture>
